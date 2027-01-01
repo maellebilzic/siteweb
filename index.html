@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maëlle Bilzic — Réalisatrice, vidéaste, photographe</title>
+  <meta name="claude:search" content="Portfolio one-page d'une réalisatrice, vidéaste et photographe, en blanc. Grille fine, grand collage photo de l'artiste assise sur une chaussure géante, annotations reliées par des traits, dont une ouvre le showreel, bande de photos et projets.">
+  <meta name="description" content="Portfolio de Maëlle Bilzic, réalisatrice, vidéaste et photographe : clips musicaux, courts-métrages, publicités et photographie.">
+  <meta property="og:title" content="Maëlle Bilzic — Réalisatrice, vidéaste, photographe">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/brand/monogramme-liquide-sombre.png" type="image/png">
+  <link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23000' stroke-width='2'/%3E%3Crect x='12' y='12' width='8' height='8'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/azeret-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="accueil">
+  <a class="skip" href="#projets">Aller aux projets</a>
+
+  <!-- grille fixe de fond -->
+  <div class="grid-bg" aria-hidden="true">
+    <i class="gl v v1"></i><i class="gl v v2"></i><i class="gl v v3"></i>
+    <i class="gl h h1"></i><i class="gl h h2"></i>
+    <b class="cross" style="--x:16.666%;--y:33.333%"></b><b class="cross" style="--x:50%;--y:33.333%"></b><b class="cross" style="--x:83.333%;--y:33.333%"></b>
+    <b class="cross" style="--x:16.666%;--y:66.666%"></b><b class="cross" style="--x:50%;--y:66.666%"></b><b class="cross" style="--x:83.333%;--y:66.666%"></b>
+  </div>
+
+  <!-- barre du haut -->
+  <header class="top">
+    <p class="clock mono"><span class="dim" data-scr>Heure locale</span><span><span data-site-city>PAR</span> <time id="clock">--:--</time></span></p>
+    <a class="retour mono" href="#top">Retour à l'accueil</a>
+    <div class="top__right">
+      <a class="brand mono" href="#top" data-site="name" data-scr>Maëlle Bilzic</a>
+      <button class="pill mono" type="button" data-open-contact>Contact</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ACCUEIL -->
+    <section class="hero" id="top" aria-label="Accueil">
+      <h1 class="headline display" id="headline" data-scr>Creating images, telling stories.</h1>
+
+      <figure class="moi" id="moi"><img class="ombre" src="assets/media/ombre.webp" alt="" aria-hidden="true"><img class="photo" src="assets/media/moi.webp" width="1705" height="2566" alt="Maëlle Bilzic, assise sur une chaussure géante" fetchpriority="high"></figure>
+
+      <svg class="leaders" id="leaders" aria-hidden="true"></svg>
+      <button class="callout callout--lien mono" type="button" id="reelOpen" data-callout="2" data-node="reel" data-scr></button>
+      <a class="callout callout--lien mono" href="#galerie" data-callout="1" data-node="left" data-scr></a>
+      <a class="callout callout--lien mono" href="#projets" data-callout="0" data-node="top" data-scr></a>
+
+      <ul class="domains mono" id="domains"></ul>
+
+      <div class="qui">
+        <p class="mono" id="cardRoles"></p>
+        <p class="mono" id="cardWhere"></p>
+        <ul class="pills" id="heroSocials"></ul>
+      </div>
+    </section>
+
+    <!-- PAGE GALERIE PHOTO -->
+    <section class="strip page" id="galerie" aria-labelledby="galTitle">
+      <header class="projects__head">
+        <h2 class="display" id="galTitle" data-site="photosTitle" tabindex="-1">Galerie photo</h2>
+        <p class="mono">(<span data-site="photosIntro">Survolez pour voir, cliquez pour agrandir</span>)</p>
+      </header>
+      <div class="strip__track" id="strip"></div>
+      <p class="autre"><a class="callout--lien mono" href="#projets">Voir les projets</a></p>
+    </section>
+
+    <!-- PAGE PROJETS -->
+    <section class="projects page" id="projets" aria-labelledby="projTitle">
+      <header class="projects__head">
+        <h2 class="display" id="projTitle" data-site="galleryTitle" tabindex="-1">Projets</h2>
+        <p class="mono">(<span data-site="galleryIntro" data-scr>Survolez pour voir, cliquez pour regarder</span>)</p>
+      </header>
+      <div class="field" id="field"></div>
+      <ul class="index mono" id="index"></ul>
+      <p class="autre"><a class="callout--lien mono" href="#galerie">Voir la galerie photo</a></p>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer class="foot">
+      <button class="foot__cta display" type="button" data-open-contact data-site="contact.title" data-scr>Let's work together.</button>
+      <div class="foot__cols mono">
+        <div>
+          <p class="dim" data-scr>Écrire</p>
+          <a id="footMail" href="mailto:maellebilzic@gmail.com">maellebilzic@gmail.com</a>
+        </div>
+        <div>
+          <p class="dim" data-scr>Suivre</p>
+          <ul class="pills" id="footSocials"></ul>
+        </div>
+        <div>
+          <p class="dim" data-scr>Actuellement</p>
+          <p>À <span data-site="city">Paris</span>, France</p>
+          <p>© <span id="year"></span> <span data-site="name">Maëlle Bilzic</span></p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- PANNEAU PROJET -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__veil" data-close></div>
+    <div class="modal__panel">
+      <div class="m-side">
+        <div class="m-side__top mono"><span id="mNum">01.</span><button class="xbox" type="button" data-close aria-label="Fermer">×</button></div>
+        <h2 class="m-title display" id="mTitle"></h2>
+        <ul class="m-meta" id="mMeta"></ul>
+        <nav class="m-nav mono" aria-label="Autres projets">
+          <button type="button" id="prevBtn">← Précédent</button>
+          <button type="button" id="nextBtn">Suivant →</button>
+        </nav>
+      </div>
+      <div class="m-main">
+        <div class="m-media" id="mMedia"></div>
+        <div class="m-text">
+          <p class="m-text__title display" id="mTitle2"></p>
+          <p class="mono" id="mDesc"></p>
+          <p class="mono dim" id="mFoot"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PANNEAU CONTACT -->
+  <div class="modal modal--contact" id="contact" role="dialog" aria-modal="true" aria-labelledby="cTitle" hidden>
+    <div class="modal__veil" data-close></div>
+    <div class="modal__panel">
+      <div class="m-side">
+        <div class="m-side__top mono"><span data-scr>Contact</span><button class="xbox" type="button" data-close aria-label="Fermer">×</button></div>
+        <h2 class="m-title display" id="cTitle" data-site="contact.title">Let's work together.</h2>
+        <p class="m-lead mono" data-site="contact.intro"></p>
+        <div class="c-links mono">
+          <a id="contactMail" href="mailto:maellebilzic@gmail.com">maellebilzic@gmail.com</a>
+          <a id="contactPhone" href="#" hidden></a>
+          <ul class="pills" id="contactSocials"></ul>
+        </div>
+      </div>
+      <div class="m-main">
+        <form class="form mono" id="contactForm" novalidate>
+          <div class="field-row"><label for="f-name">01. Nom et prénom</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field-row"><label for="f-email">02. Adresse e-mail</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field-row"><label for="f-subject">03. Objet de la demande</label><input id="f-subject" name="subject" type="text" required></div>
+          <div class="field-row"><label for="f-message">04. Message</label><textarea id="f-message" name="message" rows="6" required></textarea></div>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form__foot">
+            <button class="send" type="submit"><span class="send__label">Envoyer</span><span class="send__bits" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span></button>
+            <p class="form__status" id="formStatus" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="lens" id="lens" aria-hidden="true"><span class="lens__label mono" id="lensLabel"></span></div>
+  <!-- PHOTO EN GRAND -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo en grand" hidden>
+    <button class="lightbox__veil" type="button" data-lb-close aria-label="Fermer" tabindex="-1"></button>
+    <figure class="lightbox__fig"><img id="lbImg" alt=""></figure>
+    <p class="lightbox__count mono" id="lbCount">01/10</p>
+    <button class="lightbox__nav lightbox__nav--prev mono" type="button" id="lbPrev" aria-label="Photo précédente">←</button>
+    <button class="lightbox__nav lightbox__nav--next mono" type="button" id="lbNext" aria-label="Photo suivante">→</button>
+    <button class="xbox lightbox__x" type="button" data-lb-close aria-label="Fermer">×</button>
+  </div>
+
+  <!-- SHOWREEL EN GRAND -->
+  <div class="lightbox cine" id="cine" role="dialog" aria-modal="true" aria-label="Showreel" hidden>
+    <button class="lightbox__veil" type="button" data-cine-close aria-label="Fermer" tabindex="-1"></button>
+    <video id="cineVideo" controls playsinline preload="none"></video>
+    <button class="xbox lightbox__x" type="button" data-cine-close aria-label="Fermer">×</button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+  <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#f-name,#f-email,#f-subject,#f-message').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
