@@ -6,8 +6,6 @@
     "description": "Une femme seule face à l'immensité de la ville. Elle incarne une élégance moderne, libre et affirmée : une vision poétique de la mode parisienne, où chaque mouvement, chaque regard et chaque détail racontent une histoire.",
     "thumbnail": "assets/films/cequiestre.jpg",
     "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/GqtCKZnp7Az/embed",
-    "preview": "",
-    "video": "",
     "format": "paysage",
     "hidden": false
   },
@@ -17,9 +15,7 @@
     "year": 2026,
     "description": "Dina, une artiste peintre dans la vingtaine, garde chez elle une part secrète d'elle-même. Elles vivent en harmonie, jusqu'au jour où Dina se tourne vers le dehors et rapporte un scarabée : un ami pour l'une, un parasite pour l'autre.",
     "thumbnail": "assets/films/backus.jpg",
-    "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/DGKErjHs6ex/embed",
-    "preview": "",
-    "video": "",
+    "videoUrl": "https://youtu.be/ivA-_njwWRs",
     "format": "paysage",
     "hidden": false
   },
@@ -30,8 +26,6 @@
     "description": "Deux personnes tombent amoureuses uniquement à travers leurs rêves, sans jamais oser se rapprocher dans la vie réelle. Le quotidien est en noir et blanc ; le rêve, en couleurs vives, devient le seul espace où leurs émotions existent pleinement.",
     "thumbnail": "assets/films/love-is-blind.jpg",
     "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/HiV-D8NHLp4/embed",
-    "preview": "",
-    "video": "",
     "format": "paysage",
     "hidden": false
   },
@@ -41,9 +35,7 @@
     "year": 2026,
     "description": "Le combat intérieur d'une jeune femme prisonnière de ses pensées obsessionnelles. Plus elle lutte contre son esprit pour garder le contrôle, plus il semble se fissurer.",
     "thumbnail": "assets/films/scission.jpg",
-    "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/Nr5g5ohPmfj/embed",
-    "preview": "",
-    "video": "",
+    "videoUrl": "https://youtu.be/ZRN-dVa6Bdk?si=i-wbzxbHdb78V5V8",
     "format": "paysage",
     "hidden": false
   },
@@ -54,8 +46,6 @@
     "description": "Comment la douleur façonne l'expression de soi, et comment créer peut devenir une façon de survivre : la beauté qui naît des fissures.",
     "thumbnail": "assets/films/ecorce.jpg",
     "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/D4x4aRcboKd/embed",
-    "preview": "",
-    "video": "",
     "format": "paysage",
     "hidden": false
   }
