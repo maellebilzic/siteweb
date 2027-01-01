@@ -1,0 +1,71 @@
+media:
+  - name: media
+    label: Photos et vidéos
+    input: assets/media
+    output: assets/media
+  - name: films
+    label: Images des projets
+    input: assets/films
+    output: assets/films
+
+# merge garde les réglages du site qui ne sont pas affichés dans le formulaire
+settings:
+  content:
+    merge: true
+
+content:
+  - name: projets
+    label: Projets
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - { name: title, label: Titre, type: string, required: true }
+      - { name: category, label: Type, type: string, description: "Clip, court-métrage, publicité…" }
+      - { name: year, label: Année, type: number }
+      - { name: description, label: Description, type: text }
+      - { name: thumbnail, label: Image, type: image, options: { media: films } }
+      - { name: videoUrl, label: Lien du film, type: string, description: "Lien YouTube, Vimeo ou Adobe Portfolio" }
+      - { name: video, label: Film en fichier, type: file, options: { media: media }, description: "Seulement s'il n'y a pas de lien" }
+      - { name: preview, label: Extrait au survol, type: file, options: { media: media } }
+      - { name: photos, label: Photos du projet, type: image, list: true, options: { media: media }, description: "Pour un projet photo, sans film" }
+      - { name: format, label: Format, type: select, options: { values: [paysage, carré, portrait] } }
+      - { name: hidden, label: Cacher ce projet, type: boolean }
+
+  - name: photos
+    label: Galerie photo
+    type: file
+    path: content/photos.json
+    format: json
+    list: true
+    fields:
+      - { name: image, label: Photo, type: image, options: { media: media } }
+
+  - name: site
+    label: Textes, showreel et contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: name, label: Nom, type: string }
+      - { name: headline, label: Titre de l'accueil, type: string }
+      - { name: services, label: Liste en bas à gauche, type: string, list: true }
+      - { name: showreelFull, label: Showreel, type: file, options: { media: media } }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: title, label: Titre, type: string }
+          - { name: intro, label: Texte, type: text }
+          - { name: email, label: E-mail, type: string }
+          - { name: phone, label: Téléphone, type: string }
+          - { name: web3formsKey, label: Clé du formulaire, type: string }
+          - { name: successMessage, label: Message après envoi, type: string }
+      - name: socials
+        label: Réseaux
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Nom, type: string }
+          - { name: url, label: Lien, type: string }
