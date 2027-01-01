@@ -5,7 +5,7 @@
     "year": 2026,
     "description": "Une femme seule face à l'immensité de la ville. Elle incarne une élégance moderne, libre et affirmée : une vision poétique de la mode parisienne, où chaque mouvement, chaque regard et chaque détail racontent une histoire.",
     "thumbnail": "assets/films/cequiestre.jpg",
-    "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/GqtCKZnp7Az/embed",
+    "videoUrl": "https://youtu.be/hSUfm90uZgU",
     "format": "paysage",
     "hidden": false
   },
@@ -25,7 +25,7 @@
     "year": 2026,
     "description": "Deux personnes tombent amoureuses uniquement à travers leurs rêves, sans jamais oser se rapprocher dans la vie réelle. Le quotidien est en noir et blanc ; le rêve, en couleurs vives, devient le seul espace où leurs émotions existent pleinement.",
     "thumbnail": "assets/films/love-is-blind.jpg",
-    "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/HiV-D8NHLp4/embed",
+    "videoUrl": "https://youtu.be/xS7QdVkZDpA",
     "format": "paysage",
     "hidden": false
   },
@@ -45,8 +45,24 @@
     "year": 2025,
     "description": "Comment la douleur façonne l'expression de soi, et comment créer peut devenir une façon de survivre : la beauté qui naît des fissures.",
     "thumbnail": "assets/films/ecorce.jpg",
-    "videoUrl": "https://www-ccv.adobe.io/v1/player/ccv/D4x4aRcboKd/embed",
+    "videoUrl": "https://youtu.be/SouWxL8U5PA",
     "format": "paysage",
+    "hidden": false
+  },
+  {
+    "title": "Une Nuit",
+    "category": "Clip",
+    "year": 2026,
+    "description": "Clip de SML et KOUADJI pour le morceau UNE NUIT.",
+    "videoUrl": "https://youtu.be/kREYWySeKFo?si=DdXRdt5kr-3KpRwY",
+    "hidden": false
+  },
+  {
+    "title": "BLMH",
+    "category": "Événementiel ",
+    "year": 2026,
+    "description": "Montage des images des tournées événementiel du groupe BLMH. ",
+    "videoUrl": "https://youtu.be/rNwP4PrPRuw?si=k9NHNaScZlGySB1O",
     "hidden": false
   }
 ]
